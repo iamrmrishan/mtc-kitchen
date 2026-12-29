@@ -1,149 +1,267 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-@custom-variant dark (&:is(.dark *));
+/*
+ * Route Board: the site is a Sri Lankan private bus, painted. Enamel coach
+ * paint in whole bands (navy, mist blue, azure, deep ink), chrome stripes
+ * between them, and sign-painter lettering with hard drop shadows.
+ */
+:root {
+  --navy: #17496b;
+  --mist: #e2eff6;
+  --azure: #1d6f96;
+  --ink: #0c2233;
+  --white: #ffffff;
+  --chrome: #bcd0dc;
+  /* Secondary text, tinted from each band's own paint (all ≥4.5:1). */
+  --on-navy-2: #cfe3ef;
+  --on-mist-2: #3d5566;
+  --on-azure-2: #e3f1f8;
+  --on-ink-2: #b4c8d4;
+  --on-white-2: #4a6070;
+  --focus: var(--ink);
+  --sign-shadow: #9fc0d3;
+}
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: "Roboto", sans-serif;
-  --font-icon: "FontAwesome5Pro-Regular", "FontAwesome5Brands-Regular";
-  --font-mono: var(--font-geist-mono);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: 1.5625rem;
-  --radius-xl: calc(var(--radius) + 4px);
-  --text-transform-heading: uppercase;
-  --letter-spacing-heading: 0.23em;
-  --text-align-heading: center;
-}
-
-:root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
-}
-
-.btn-gold {
-  background-color: #2B4F81; /* golden blue base */
-}
-
-.btn-gold:hover {
-  background-color: #3B6095; /* hover with a warmer, slightly lighter blue */
-}
-
-.text-gold-hover:hover {
-  color: #3B6095; /* same as button hover for consistency */
-}
-
-
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground font-sans;
-  }
+  --color-navy: var(--navy);
+  --color-mist: var(--mist);
+  --color-azure: var(--azure);
+  --color-ink: var(--ink);
+  --color-chrome: var(--chrome);
+  --color-on-navy-2: var(--on-navy-2);
+  --color-on-mist-2: var(--on-mist-2);
+  --color-on-azure-2: var(--on-azure-2);
+  --color-on-ink-2: var(--on-ink-2);
+  --color-on-white-2: var(--on-white-2);
+  --font-sign: var(--font-bungee);
+  --font-sans: var(--font-archivo);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @layer base {
-  * {
-    @apply border-border outline-ring/50;
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+    color-scheme: light;
+    accent-color: var(--ink);
+    scrollbar-color: var(--azure) var(--mist);
   }
   body {
-    @apply bg-background text-foreground;
+    background: var(--ink);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--ink);
+    color: var(--white);
+  }
+  input,
+  textarea {
+    caret-color: var(--ink);
+  }
+  a {
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 2px;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Paint bands. Each sets its own text colours and focus ring colour. */
+@utility band-navy {
+  background: var(--navy);
+  color: var(--white);
+  --focus: var(--white);
+  --sign-shadow: #1d6f96;
+}
+@utility band-mist {
+  background: var(--mist);
+  color: var(--ink);
+  --focus: var(--ink);
+  --sign-shadow: #9fc0d3;
+}
+@utility band-azure {
+  background: var(--azure);
+  color: var(--white);
+  --focus: var(--white);
+  --sign-shadow: #0c2233;
+}
+/* Enamel white: the fare chart's ground. */
+@utility band-white {
+  background: var(--white);
+  color: var(--ink);
+  --focus: var(--ink);
+  --sign-shadow: #b5d3e4;
+}
+@utility band-ink {
+  background: var(--ink);
+  color: var(--white);
+  --focus: var(--white);
+  --sign-shadow: #1d6f96;
+}
+
+/* Chrome trim between paint bands. */
+/* Segmented trim: white and chrome blocks with a polished sheen. */
+@utility chrome-stripe {
+  height: 14px;
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 0.75), rgb(255 255 255 / 0) 50%, rgb(0 0 0 / 0.16)),
+    repeating-linear-gradient(90deg, #ffffff 0 40px, var(--chrome) 40px 80px);
+  border-block: 2px solid var(--ink);
+}
+
+/* Sign-painter lettering: a hard drop shadow in a second paint. */
+@utility sign {
+  font-family: var(--font-bungee);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+@utility sign-shadow {
+  text-shadow: 0.06em 0.06em 0 var(--sign-shadow);
+}
+@utility sign-shadow-ink {
+  text-shadow: 0.055em 0.055em 0 var(--ink);
+}
+
+/* Condensed caps for labels on plates and fields. */
+@utility plate-label {
+  font-family: var(--font-archivo);
+  font-stretch: 75%;
+  font-weight: 800;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* The route board's destination swaps in like a new painted panel. */
+@keyframes panel-in {
+  from {
+    clip-path: inset(100% 0 0 0);
+    transform: translateY(0.18em);
+    filter: blur(6px);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: none;
+    filter: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .panel-in {
+    animation: panel-in 700ms var(--ease-out-expo) both;
+  }
+}
+
+/* Bus-window scenes (components/window-scenes.tsx). Without motion each
+   scene is a still: the plane mid-sky, the stamp mark already printed. */
+.ws-stamp {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ws-drift-slow,
+  .ws-drift-mid,
+  .ws-drift-fast {
+    animation: ws-drift linear infinite;
+  }
+  .ws-drift-slow { animation-duration: 60s; }
+  .ws-drift-mid { animation-duration: 34s; }
+  .ws-drift-fast { animation-duration: 18s; }
+
+  .ws-plane {
+    animation: ws-fly 11s linear infinite;
+  }
+
+  .ws-stamp {
+    animation: ws-stamp 4.8s var(--ease-out-expo) infinite;
+  }
+  .ws-stamp-mark {
+    animation: ws-stamp-mark 4.8s linear infinite;
+  }
+
+  .ws-sway {
+    transform-box: fill-box;
+    transform-origin: 50% 70%;
+    animation: ws-sway 4s ease-in-out infinite alternate;
+  }
+  .ws-bob {
+    animation: ws-bob 3.2s ease-in-out infinite alternate;
+  }
+  .ws-waves-back {
+    animation: ws-wave 7s linear infinite;
+  }
+  .ws-waves-front {
+    animation: ws-wave 4.5s linear infinite reverse;
+  }
+}
+@keyframes ws-drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-400px); }
+}
+@keyframes ws-fly {
+  from { transform: translate(-90px, 230px) rotate(-14deg); }
+  to { transform: translate(520px, 60px) rotate(-14deg); }
+}
+@keyframes ws-stamp {
+  0%, 12% { transform: translate(276px, 60px) rotate(-14deg); opacity: 0; }
+  24% { transform: translate(276px, 70px) rotate(-14deg); opacity: 1; }
+  34% { transform: translate(266px, 160px) rotate(-12deg) scale(0.96); opacity: 1; }
+  44% { transform: translate(266px, 156px) rotate(-12deg); opacity: 1; }
+  60% { transform: translate(300px, 40px) rotate(-16deg); opacity: 0; }
+  100% { transform: translate(300px, 40px) rotate(-16deg); opacity: 0; }
+}
+@keyframes ws-stamp-mark {
+  0%, 33% { opacity: 0; }
+  35%, 88% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes ws-sway {
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(3deg); }
+}
+@keyframes ws-bob {
+  from { transform: translate(286px, 214px) rotate(-3deg); }
+  to { transform: translate(286px, 220px) rotate(3deg); }
+}
+@keyframes ws-wave {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100px); }
+}
+
+/* Native selects: an ink chevron, no platform chrome. */
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1.1rem;
+  padding-right: 2.5rem !important;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}

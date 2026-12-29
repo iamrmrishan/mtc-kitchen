@@ -1,27 +1,30 @@
-import { TestimonialCarousel } from "@/components/fb-reviews";
-import GallerySection from "@/components/gallery-section";
-import HeroSection from "@/components/hero-section";
-import MidHeroSection from "@/components/mid-hero-section";
-import TestimonialsSection from "@/components/testimonials-section";
-import WhatsappWrapper from "@/components/whatsapp-chat-wrapper";
+import { Hero } from "@/components/hero";
+import { Services } from "@/components/services";
+import { VisaFees } from "@/components/visa-fees";
+import { FindUs } from "@/components/find-us";
+import { Reviews } from "@/components/reviews";
+import { WhatsAppButton } from "@/components/whatsapp-button";
 
 export default function Home() {
   return (
-    <div>
-      <div id="flights">
-        <HeroSection></HeroSection>
-      </div>
+    <>
+      <Hero />
       <div id="services">
-        <MidHeroSection></MidHeroSection>
+        <Services />
       </div>
+      <div aria-hidden className="chrome-stripe" />
+      <div id="visa-fees">
+        <VisaFees />
+      </div>
+      <div aria-hidden className="chrome-stripe" />
       <div id="findus">
-        <TestimonialsSection></TestimonialsSection>
+        <FindUs />
       </div>
+      <div aria-hidden className="chrome-stripe" />
       <div id="reviews">
-        <TestimonialCarousel />
-        <GallerySection></GallerySection>
+        <Reviews />
       </div>
-        <WhatsappWrapper/>
-    </div>
+      <WhatsAppButton />
+    </>
   );
 }

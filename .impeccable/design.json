@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T13:31:39+00:00",
+  "title": "Design System: Skyrim Travels",
+  "extensions": {
+    "colorMeta": {
+      "bus-red": {
+        "role": "primary",
+        "displayName": "Bus Red",
+        "canonical": "oklch(56.2% 0.214 27.9)",
+        "tonalRamp": [
+          "#1c0202",
+          "#460102",
+          "#7e0000",
+          "#ad000a",
+          "#db2d28",
+          "#ef7366",
+          "#f3b1a8",
+          "#faeae8"
+        ]
+      },
+      "sign-yellow": {
+        "role": "secondary",
+        "displayName": "Sign Yellow",
+        "canonical": "oklch(85.8% 0.173 88.2)",
+        "tonalRamp": [
+          "#0e0b04",
+          "#2a2008",
+          "#4e3a00",
+          "#725700",
+          "#987500",
+          "#be9936",
+          "#dbc283",
+          "#f5eede"
+        ]
+      },
+      "peacock-teal": {
+        "role": "tertiary",
+        "displayName": "Peacock Teal",
+        "canonical": "oklch(52.8% 0.091 184.9)",
+        "tonalRamp": [
+          "#010e0c",
+          "#002824",
+          "#004942",
+          "#006a61",
+          "#308b81",
+          "#70aca3",
+          "#aecbc7",
+          "#eaf0ef"
+        ]
+      },
+      "coach-ink": {
+        "role": "neutral",
+        "displayName": "Coach Ink",
+        "canonical": "oklch(17.8% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#222222",
+          "#3d3d3d",
+          "#5b5b5b",
+          "#7a7a7a",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ]
+      },
+      "chrome": {
+        "role": "neutral",
+        "displayName": "Chrome",
+        "canonical": "oklch(84.9% 0.009 247.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#212223",
+          "#3b3d3f",
+          "#595b5e",
+          "#777b7e",
+          "#9b9fa2",
+          "#c2c4c7",
+          "#eeeeef"
+        ]
+      },
+      "enamel-white": {
+        "role": "neutral",
+        "displayName": "Enamel White"
+      },
+      "on-red-2": {
+        "role": "neutral",
+        "displayName": "Second on Red"
+      },
+      "on-yellow-2": {
+        "role": "neutral",
+        "displayName": "Second on Yellow"
+      },
+      "on-teal-2": {
+        "role": "neutral",
+        "displayName": "Second on Teal"
+      },
+      "on-ink-2": {
+        "role": "neutral",
+        "displayName": "Second on Ink"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Sign Display",
+        "purpose": "Hero heading and footer sign-off; hard painted shadow."
+      },
+      "headline": {
+        "displayName": "Sign Headline",
+        "purpose": "Section headings on each band."
+      },
+      "title": {
+        "displayName": "Sign Title",
+        "purpose": "Panel and service names, dialog titles, the primary button."
+      },
+      "body-lead": {
+        "displayName": "Lead",
+        "purpose": "Intro sentence under a heading, 44-60ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Copy and field values."
+      },
+      "label": {
+        "displayName": "Plate Label",
+        "purpose": "Condensed caps for labels, nav, captions, route line."
+      },
+      "script": {
+        "displayName": "Sinhala / Tamil",
+        "purpose": "Sinhala and Tamil Colombo line on the route board: white, red painted shadow."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sign-shadow-red",
+        "value": "0.06em 0.06em 0 var(--red)",
+        "purpose": "Hard painted text shadow under yellow or ink sign lettering."
+      },
+      {
+        "name": "sign-shadow-ink",
+        "value": "0.055em 0.055em 0 var(--ink)",
+        "purpose": "Hard painted text shadow under white sign lettering on red or teal."
+      },
+      {
+        "name": "plate",
+        "value": "0 6px 14px -8px rgb(0 0 0 / 0.45)",
+        "purpose": "White and teal plates."
+      },
+      {
+        "name": "plate-primary",
+        "value": "0 10px 22px -10px rgb(0 0 0 / 0.55)",
+        "purpose": "Ink primary button; pressed 0 4px 10px -6px rgb(0 0 0 / 0.5)."
+      },
+      {
+        "name": "board",
+        "value": "0 24px 50px -24px rgb(0 0 0 / 0.7)",
+        "purpose": "Route board on red."
+      },
+      {
+        "name": "embed",
+        "value": "0 18px 34px -20px rgb(0 0 0 / 0.7)",
+        "purpose": "Review embed frames."
+      },
+      {
+        "name": "dialog",
+        "value": "0 30px 60px -20px rgb(0 0 0 / 0.6)",
+        "purpose": "Modals over a 70% ink scrim."
+      },
+      {
+        "name": "field-focus",
+        "value": "0 0 0 4px var(--red)",
+        "purpose": "Field focus ring replacing the outline."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Route board destination repaint."
+      },
+      {
+        "name": "panel-in",
+        "value": "700ms ease-out-expo; clip-path inset(100% 0 0 0) + translateY(0.18em) + blur(6px) to none",
+        "purpose": "New destination wipes up like a fresh painted panel; off under reduced motion."
+      },
+      {
+        "name": "plate-press",
+        "value": "150ms ease-out; translateY(2px)",
+        "purpose": "Plates sink when pressed and their shadow shrinks."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action on a band: ink plate, yellow sign lettering.",
+      "html": "<div class=\"ds-band-yellow\"><button class=\"ds-btn-primary\">Request a quote</button></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-yellow{background:var(--yellow);padding:24px} .ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2.5px solid var(--ink,#111);border-radius:10px;font-family:Archivo,sans-serif;font-weight:800;white-space:nowrap;cursor:pointer;transition:transform .15s ease-out,box-shadow .15s ease-out,background-color .15s ease-out,color .15s ease-out;font-family:Bungee,sans-serif;font-weight:400;line-height:.95;letter-spacing:-.01em;text-transform:uppercase;background:var(--ink);color:var(--yellow);height:56px;padding:0 28px;font-size:20px;letter-spacing:.025em;box-shadow:0 10px 22px -10px rgb(0 0 0/.55)} .ds-btn-primary:hover{background:#262626} .ds-btn-primary:active{transform:translateY(2px);box-shadow:0 4px 10px -6px rgb(0 0 0/.5)} .ds-btn-primary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Plate Button",
+      "kind": "button",
+      "refersTo": "button-plate",
+      "description": "Secondary plate on any band; repaints yellow on hover.",
+      "html": "<div class=\"ds-band-red\"><button class=\"ds-btn-plate\">Call us</button></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-red{background:var(--red);padding:24px} .ds-btn-plate{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2.5px solid var(--ink,#111);border-radius:10px;font-family:Archivo,sans-serif;font-weight:800;white-space:nowrap;cursor:pointer;transition:transform .15s ease-out,box-shadow .15s ease-out,background-color .15s ease-out,color .15s ease-out;background:#fff;color:var(--ink);height:48px;padding:0 20px;font-size:15px;box-shadow:0 6px 14px -8px rgb(0 0 0/.45)} .ds-btn-plate:hover{background:var(--yellow)} .ds-btn-plate:active{transform:translateY(2px);box-shadow:none} .ds-btn-plate:focus-visible{outline:3px solid var(--yellow,#ffc812);outline-offset:3px;}"
+    },
+    {
+      "name": "WhatsApp Button",
+      "kind": "button",
+      "refersTo": "button-whatsapp",
+      "description": "Every WhatsApp action is a teal plate.",
+      "html": "<div class=\"ds-band-yellow\"><a class=\"ds-btn-wa\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z\"/></svg>Chat on WhatsApp</a></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-yellow{background:var(--yellow);padding:24px} .ds-btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2.5px solid var(--ink,#111);border-radius:10px;font-family:Archivo,sans-serif;font-weight:800;white-space:nowrap;cursor:pointer;transition:transform .15s ease-out,box-shadow .15s ease-out,background-color .15s ease-out,color .15s ease-out;background:var(--teal);color:#fff;height:48px;padding:0 20px;font-size:15px;text-decoration:none;box-shadow:0 6px 14px -8px rgb(0 0 0/.45)} .ds-btn-wa:hover{background:#0c8f84} .ds-btn-wa:active{transform:translateY(2px);box-shadow:none} .ds-btn-wa:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "White plate with an ink edge on the paint; condensed caps label; red focus ring.",
+      "html": "<div class=\"ds-band-yellow\"><label class=\"ds-label\">Passengers<input class=\"ds-field\" placeholder=\"2 adults\"></label></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-yellow{background:var(--yellow);padding:24px} .ds-label{font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;display:grid;gap:6px;color:var(--ink)} .ds-field{font:600 16px Archivo,sans-serif;text-transform:none;letter-spacing:0;height:48px;padding:0 14px;border:2.5px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);outline:none;caret-color:var(--red);transition:box-shadow .15s} .ds-field::placeholder{color:#6b5a1f;font-weight:500} .ds-field:focus-visible{box-shadow:0 0 0 4px var(--red)}"
+    },
+    {
+      "name": "Trip Toggle",
+      "kind": "chip",
+      "refersTo": "toggle-chip",
+      "description": "Pill toggle in condensed caps; selected fills ink with yellow lettering.",
+      "html": "<div class=\"ds-band-yellow\"><button class=\"ds-chip\" aria-pressed=\"true\">Return</button> <button class=\"ds-chip\" aria-pressed=\"false\">One way</button></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-yellow{background:var(--yellow);padding:24px;display:flex;gap:8px} .ds-chip{font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;font-size:14px;height:40px;padding:0 16px;border:2.5px solid var(--ink);border-radius:9999px;background:transparent;color:var(--ink);cursor:pointer;transition:background-color .15s} .ds-chip:hover{background:#fff} .ds-chip[aria-pressed=true]{background:var(--ink);color:var(--yellow)} .ds-chip:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky ink bar: logo on a white plate, yellow condensed-caps links, teal WhatsApp pill.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-logo\">Skyrim</span><a href=\"#\">Services</a><a href=\"#\">Find us</a><a href=\"#\">Reviews</a><a class=\"ds-pill\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z\"/></svg>WhatsApp</a></nav>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-nav{background:var(--ink);height:64px;display:flex;align-items:center;gap:4px;padding:0 16px} .ds-logo{background:#fff;color:var(--ink);border-radius:8px;padding:4px 10px;margin-right:20px;font:800 16px Archivo,sans-serif} .ds-nav a{font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;font-size:15px;color:var(--yellow);text-decoration:none;padding:8px 12px;border-radius:6px;transition:background-color .15s,color .15s} .ds-nav a:hover{background:var(--yellow);color:var(--ink)} .ds-nav a:focus-visible{outline:3px solid var(--yellow,#ffc812);outline-offset:3px;} .ds-nav a.ds-pill{margin-left:auto;display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;border-radius:9999px;border:2px solid #fff} .ds-nav a.ds-pill:hover{background:#0c8f84;color:#fff}"
+    },
+    {
+      "name": "Route Board",
+      "kind": "custom",
+      "refersTo": "route-board",
+      "description": "The signature destination board: Sinhala and Tamil Colombo line, then origin to destination in yellow shadowed sign lettering.",
+      "html": "<div class=\"ds-band-red\"><div class=\"ds-board\"><p class=\"ds-tri\"><span>කොළඹ</span><span>கொழும்பு</span></p><p class=\"ds-route\"><span class=\"ds-from\">Colombo</span><svg class=\"ds-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 8l4 4-4 4M2 12h20\"/></svg><span class=\"ds-to\">Dubai</span></p><p class=\"ds-line\">CMB → DXB · Dubai</p></div></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-red{background:var(--red);padding:20px} .ds-board{background:var(--ink);color:#fff;border:6px solid var(--yellow);border-radius:22px;padding:24px 28px;box-shadow:0 24px 50px -24px rgb(0 0 0/.7)} .ds-tri{margin:0;display:flex;flex-wrap:wrap;gap:4px 16px;color:#fff;text-shadow:.06em .06em 0 var(--red);font:700 24px 'Noto Sans Sinhala','Noto Sans Tamil',Archivo,sans-serif} .ds-route{margin:8px 0 0;display:flex;align-items:center;gap:.3em;font-size:44px;font-family:Bungee,sans-serif;font-weight:400;line-height:.95;letter-spacing:-.01em;text-transform:uppercase;} .ds-arrow{width:.8em;height:.8em;color:#fff} .ds-from,.ds-to{color:var(--yellow);text-shadow:.06em .06em 0 var(--red)} .ds-line{font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;margin:16px 0 0;color:var(--on-ink-2)}"
+    },
+    {
+      "name": "Coach Window",
+      "kind": "custom",
+      "refersTo": "chrome",
+      "description": "Chrome-framed, round-topped, ink-sealed window for photos and the map; on services, set in a red bus-body panel over a chrome belt line.",
+      "html": "<div class=\"ds-body\"><div class=\"ds-frame\"><div class=\"ds-glass\"></div></div><div class=\"ds-belt\"></div></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-body{background:var(--red);border-radius:28px;padding:16px 12px 16px;width:220px} .ds-frame{border-radius:44px 44px 14px 14px;background:linear-gradient(160deg,#fff,var(--chrome) 45%,#9aa1a8);padding:5px} .ds-glass{aspect-ratio:3/4;border:4px solid var(--ink);border-radius:39px 39px 9px 9px;background:linear-gradient(115deg,rgb(255 255 255/.28),rgb(255 255 255/0) 34%),linear-gradient(180deg,#0a7c72,#111)} .ds-belt{height:14px;margin:16px -12px 0;background:linear-gradient(180deg,rgb(255 255 255/.75),rgb(255 255 255/0) 50%,rgb(0 0 0/.16)),repeating-linear-gradient(90deg,#fff 0 40px,var(--chrome) 40px 80px);border-block:2px solid var(--ink)}"
+    },
+    {
+      "name": "Service Quote Pill",
+      "kind": "button",
+      "refersTo": "nav-link",
+      "description": "Row-end pill on ink: condensed caps, white/40 edge, fills yellow on row hover with a lifting up arrow.",
+      "html": "<div class=\"ds-band-ink\"><a class=\"ds-qpill\" href=\"#\">Get a quote<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12 7-7 7 7M12 19V5\"/></svg></a></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-ink{background:var(--ink);padding:24px} .ds-qpill{font-family:Archivo,sans-serif;font-stretch:75%;font-weight:800;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;font-size:14px;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border:2px solid rgb(255 255 255/.4);border-radius:9999px;color:#fff;text-decoration:none;transition:background-color .2s,color .2s,border-color .2s} .ds-qpill svg{transition:transform .2s} .ds-qpill:hover{background:var(--yellow);border-color:var(--yellow);color:var(--ink)} .ds-qpill:hover svg{transform:translateY(-2px)} .ds-qpill:focus-visible{outline:3px solid var(--yellow,#ffc812);outline-offset:3px;}"
+    },
+    {
+      "name": "Chrome Stripe",
+      "kind": "custom",
+      "refersTo": "chrome",
+      "description": "14px segmented chrome trim between paint bands and as the belt line under the service windows.",
+      "html": "<div class=\"ds-band-red\"></div><div class=\"ds-chrome\"></div><div class=\"ds-band-yellow\"></div>",
+      "css": ":host{--red:#d6201f;--yellow:#ffc812;--teal:#0a7c72;--ink:#111111;--chrome:#c9ced3;--on-ink-2:#c9ced3;--on-yellow-2:#4a3a00}.ds-band-red{background:var(--red);height:48px} .ds-band-yellow{background:var(--yellow);height:48px} .ds-chrome{height:14px;background:linear-gradient(180deg,rgb(255 255 255/.75),rgb(255 255 255/0) 50%,rgb(0 0 0/.16)),repeating-linear-gradient(90deg,#fff 0 40px,var(--chrome) 40px 80px);border-block:2px solid var(--ink)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Route Board",
+    "overview": "The site is a Sri Lankan private bus, painted. Every surface is a whole band of enamel coach paint (bus red, sign yellow, peacock teal, coach ink) running edge to edge, and polished chrome trim separates one band from the next. Lettering is sign-painter work: Bungee capitals with a hard drop shadow in a second paint, the way a destination board or a side panel is lettered by hand. The destination board itself is the signature: a black board with a thick yellow frame that names Colombo in Sinhala and Tamil, then the visitor's own route in yellow sign lettering.\n\nDensity is loud but plain. Bands are tall, headings are huge, copy is short and set in Archivo at comfortable sizes on the band's own paint. Content lives directly on the paint; it is framed only where a real bus frames things: the destination board, coach windows (photos and the map, in chrome frames with rounded tops), and the white plates that carry buttons, fields and the logo.",
+    "keyCharacteristics": [
+      "Full-bleed paint bands, each owning its text and focus colors.",
+      "Segmented chrome stripes (14px, ink-edged, alternating white and chrome blocks) as the divider between bands.",
+      "Bungee sign lettering, uppercase, with a hard offset shadow in red, ink or yellow.",
+      "Condensed Archivo caps (75% width, 800 weight) for every label, nav item and plate caption.",
+      "White plates with a 2.5px ink edge for anything you press or type into.",
+      "Coach windows: chrome-framed, round-topped, ink-sealed photo and map frames.",
+      "Trilingual Colombo line in Noto Sans Sinhala and Tamil on the board."
+    ],
+    "rules": [
+      {
+        "name": "The Whole Band Rule",
+        "body": "A paint is a band, not a highlight. A section takes one paint edge to edge; accents within it come from the other paints only as lettering, shadow, frame or plate.",
+        "section": "colors"
+      },
+      {
+        "name": "The Band Owns Its Ink Rule",
+        "body": "Each band sets its own text color and focus ring (yellow on red, teal and ink; ink on yellow). Secondary text uses that band's on-*-2 tint, never a generic grey.",
+        "section": "colors"
+      },
+      {
+        "name": "The Painted Shadow Rule",
+        "body": "Sign lettering carries a hard offset shadow of 0.055–0.06em in a second paint: red under yellow lettering, ink lettering on yellow, and the white script line on the board; ink under white lettering on red or teal. Shadows never blur.",
+        "section": "typography"
+      },
+      {
+        "name": "The Condensed Caption Rule",
+        "body": "Anything that labels rather than tells is condensed Archivo caps. Bungee is never used below title size except inside plates (button, toggle numerals).",
+        "section": "typography"
+      },
+      {
+        "name": "The Hard Type, Soft Box Rule",
+        "body": "Hard offset shadows belong to lettering only. A box never gets a hard offset shadow; its depth is a soft drop shadow or none.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give each section one full-bleed paint band and set its text and focus colors from that band.",
+      "Do separate bands with the chrome stripe.",
+      "Do letter headings in uppercase Bungee with a hard 0.055–0.06em shadow in a second paint.",
+      "Do put labels, nav and captions in condensed Archivo caps (800, 75% width, 0.06em).",
+      "Do make every pressable or typeable thing a plate: 10px corners, 2.5px ink edge, soft drop shadow.",
+      "Do keep exactly one ink primary button with yellow lettering per band.",
+      "Do frame only what a bus frames: the destination board, coach windows (photos, map), plates."
+    ],
+    "donts": [
+      "Don't float content in white cards on the paint; third-party embeds and screenshots are the framed exception.",
+      "Don't use paint as a small accent on a neutral page; paint comes in bands.",
+      "Don't give boxes a hard offset shadow; hard shadows are for lettering.",
+      "Don't blur a sign shadow or set Bungee in lowercase.",
+      "Don't use generic grey for secondary text; use the band's on-*-2 tint."
+    ]
+  }
+}

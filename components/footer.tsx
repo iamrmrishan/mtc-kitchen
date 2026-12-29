@@ -1,83 +1,104 @@
-"use client";
-
-import Link from "next/link";
-import { Logo } from "@/components/logo";
-import { Facebook } from "lucide-react";
 import Image from "next/image";
+import { FacebookIcon, WhatsAppIcon } from "@/components/brand-icons";
+import { LicenceBadge } from "@/components/licence-badge";
+import { localPhone, nav, site } from "@/lib/site";
 
-export default function Footer() {
+/** The back of the bus, on white so the logo sits clean: the sign-off every Sri Lankan bus carries. */
+export function Footer() {
   return (
-    <footer className="relative bg-black text-white py-16 px-4">
-      {/* Background image with dark overlay */}
-      <div className="absolute inset-0 z-0">
-        <Image
-          src="/hero4.jpg" // replace with your image
-          alt="Footer background"
-          fill
-          className="object-cover opacity-20"
-        />
-      </div>
+    <footer id="contact">
+      <div aria-hidden className="chrome-stripe" />
+      <div className="band-white">
+        <div className="mx-auto max-w-[1440px] px-4 pt-16 pb-24 md:px-8 md:pt-20">
+          <p className="sign sign-shadow text-[clamp(2.75rem,9vw,6rem)] text-navy">
+            Thank you,
+            <br />
+            come again
+          </p>
 
-      {/* Content overlay */}
-      <div className="relative z-10 max-w-6xl mx-auto text-center">
-        {/* Logo with separators */}
-        <div className="flex items-center justify-center gap-6 mb-10">
-          <div className="hidden sm:block h-px flex-1 bg-white/30" />
-          <Logo />
-          <div className="hidden sm:block h-px flex-1 bg-white/30" />
-        </div>
+          <div className="mt-14 grid gap-10 border-t-2 border-ink/15 pt-10 md:grid-cols-[1.3fr_1fr_1fr_auto]">
+            <div>
+              <span className="inline-block">
+                <Image
+                  src="/logo.png"
+                  alt={`${site.name} (Pvt) Ltd`}
+                  width={2120}
+                  height={761}
+                  className="h-12 w-auto"
+                />
+              </span>
+              <p className="mt-5 max-w-[42ch] text-on-white-2">
+                A travel agency in Madapatha, Sri Lanka. A real person finds your fare, prepares
+                your visa papers and stays with you on WhatsApp until you land.
+              </p>
+              <LicenceBadge className="mt-5" />
+            </div>
 
-        {/* Footer Columns */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-10 gap-x-8 text-sm text-gray-300">
-          {/* About */}
-          <div className="space-y-3 text-left">
-            <p className="font-semibold text-white">SKYRIM TRAVELS</p>
-            <Link href="#" className="text-gold-hover block text-xs">
-              Skyrim Travels Private Limited is a a trusted and dynamic travel
-              agency based in Sri Lanka, committed to making your travel
-              experiences exceptional.
-            </Link>
-          </div>
+            <div>
+              <h2 className="plate-label text-sm text-azure">Contact</h2>
+              <ul className="mt-4 grid gap-2">
+                {site.phones.map((p) => (
+                  <li key={p}>
+                    <a href={`tel:${p}`} className="font-bold hover:text-azure">
+                      {localPhone(p)}
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <a href={`mailto:${site.email}`} className="font-bold break-all hover:text-azure">
+                    {site.email}
+                  </a>
+                </li>
+                <li className="text-on-white-2">
+                  <address className="not-italic">{site.address.join(" ")}</address>
+                </li>
+              </ul>
+            </div>
 
-          {/* Service */}
-          <div className="space-y-3 text-left">
-            <p className="font-semibold text-white">Our Contact Info</p>
-            <Link href="#" className="text-gold-hover block text-xs">
-              +94772670638, +94768506008
-            </Link>
-            <Link href="#" className="text-gold-hover block text-xs">
-              info@skyrimtravels.lk
-            </Link>
-            <Link href="#" className="text-gold-hover block text-xs">
-              No 133/8. Batakettara,
-            </Link>
-            <Link href="#" className="text-gold-hover block text-xs">
-              Madapatha, Sri Lanka
-            </Link>
-          </div>
+            <nav aria-label="Footer">
+              <h2 className="plate-label text-sm text-azure">On this page</h2>
+              <ul className="mt-4 grid gap-2">
+                {nav.map((item) => (
+                  <li key={item.href}>
+                    <a href={item.href} className="font-bold hover:text-azure">
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
 
-          {/* Follow */}
-          <div className="space-y-3 text-center sm:text-left">
-            <p className="font-semibold text-white">Follow Us</p>
-            <div className="flex justify-center sm:justify-start gap-3 pt-1">
-              <Link
-                href="https://www.facebook.com/SkyrimTravelsLK"
-                aria-label="Facebook"
-                className="bg-white text-black rounded-full w-7 h-7 flex items-center justify-center hover:bg-gray-100 transition"
-              >
-                <Facebook fill="black" className="w-5 h-5" />
-              </Link>
+            <div>
+              <h2 className="plate-label text-sm text-azure">Follow us</h2>
+              <div className="mt-4 flex gap-3">
+                <a
+                  href={site.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Skyrim Travels on Facebook"
+                  className="grid size-12 place-items-center rounded-full bg-azure text-white transition-colors hover:bg-navy"
+                >
+                  <FacebookIcon className="size-6" />
+                </a>
+                <a
+                  href={`https://wa.me/${site.whatsapp}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Skyrim Travels on WhatsApp"
+                  className="grid size-12 place-items-center rounded-full bg-azure text-white transition-colors hover:bg-navy"
+                >
+                  <WhatsAppIcon className="size-6" />
+                </a>
+              </div>
             </div>
           </div>
-        </div>
 
-        {/* Footer Bottom */}
-        <div className="mt-12 border-t border-white/20 pt-6 text-xs text-muted-foreground">
-          <p>Copyright Online SKYRIM TRAVELS 2025 - All rights reserved.</p>
-          <p className="mt-1">
-            Responsive website design, Development & Hosting by
-            iamrmrishan(Github).
-          </p>
+          <div className="mt-12 flex flex-col gap-1 text-sm text-on-white-2 md:flex-row md:justify-between">
+            <p>
+              © {new Date().getFullYear()} {site.legalName}. All rights reserved.
+            </p>
+            <p>Design, development &amp; hosting by iamrmrishan (GitHub).</p>
+          </div>
         </div>
       </div>
     </footer>
